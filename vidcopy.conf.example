@@ -1,0 +1,27 @@
+# Settings for vidcopy.sh. Copy this file to vidcopy.conf and edit that.
+# Every setting is optional; the values below are the defaults.
+# Check the result with: ./vidcopy.sh --dry-run
+
+# Where videos go; each day gets its own folder inside.
+DEST_ROOT="$HOME/Movies/vidcopy"
+DATE_FMT="%Y-%m-%d"
+
+# Only copy videos recorded after this moment.
+SINCE="1970-01-01 00:00:00"
+
+# Camera apps to copy from: package names, each in single quotes, comma-separated.
+PACKAGES="'com.google.android.GoogleCamera'"
+
+# Skip clips this short or shorter, in milliseconds.
+MIN_DURATION_MS=1000
+
+# 1 = delete each video from the phone once its copy is verified.
+# This also deletes clips of MIN_DURATION_MS or less WITHOUT copying them.
+DELETE_FROM_PHONE=0
+
+# 1 = also make a constant-frame-rate H.264 copy for video editors (needs ffmpeg).
+CONVERT=0
+
+# 1 = move the original to the Trash once the converted copy is verified
+# (needs macOS 15 or later).
+TRASH_ORIGINAL=0
