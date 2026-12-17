@@ -48,3 +48,7 @@ Edit `vidcopy.conf` to choose the destination folder, which camera apps to copy 
 **`DELETE_FROM_PHONE=1` permanently deletes videos from the phone.** Each one is deleted only after its copy is verified to be the same size, but clips of one second or less (`MIN_DURATION_MS`) are deleted without being copied. Videos copied before you turned this on are deleted too, even if you have since removed the copy from your Mac. Do a dry run first.
 
 The log is at `~/.local/state/vidcopy/vidcopy.log`.
+
+## License
+
+[MIT](LICENSE)

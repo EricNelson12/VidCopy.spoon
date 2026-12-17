@@ -10,6 +10,7 @@ obj.__index = obj
 obj.name = "VidCopy"
 obj.version = "1.0"
 obj.author = "Eric Nelson"
+obj.license = "MIT - https://opensource.org/licenses/MIT"
 
 --- VidCopy.usbVendorID
 --- Variable
